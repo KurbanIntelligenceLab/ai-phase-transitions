@@ -1,12 +1,14 @@
 # Topical Phase Transitions in AI Research
 ### Large-Scale Evidence and an Early-Warning Signature for Emerging Topics
 
+[![Paper](https://img.shields.io/badge/Paper-QSS%202026-blue.svg)](https://doi.org/10.1162/QSS.a.532)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20635334.svg)](https://doi.org/10.5281/zenodo.20635334)
 [![arXiv](https://img.shields.io/badge/arXiv-2606.12828-b31b1b.svg)](https://arxiv.org/abs/2606.12828)
 
-Code for the paper *"Topical Phase Transitions in Artificial Intelligence Research: Large-Scale
-Evidence and an Early-Warning Signature for Emerging Topics"* by Rasul Khanbayov and Hasan Kurban,
-accepted for publication in **Quantitative Science Studies**.
+Code for the paper *"[Topical Phase Transitions in Artificial Intelligence Research: Large-Scale
+Evidence and an Early-Warning Signature for Emerging Topics](https://doi.org/10.1162/QSS.a.532)"* by
+[Rasul Khanbayov](https://rasulkhanbayov.github.io/) and [Hasan Kurban](https://www.hasankurban.com/),
+published in **Quantitative Science Studies** (MIT Press, 2026).
 
 The data needed to reproduce every figure and table are archived on Zenodo:
 **[doi:10.5281/zenodo.20635334](https://doi.org/10.5281/zenodo.20635334)** (this DOI always
@@ -146,8 +148,21 @@ Respect each site's terms of use and rate limits when scraping.
 
 ## Citation
 
-Please cite the article (Quantitative Science Studies, 2026; DOI to be added on publication) and
-the data:
+Please cite the article:
+
+```bibtex
+@article{khanbayov2026topical,
+  author    = {Khanbayov, Rasul and Kurban, Hasan},
+  title     = {Topical Phase Transitions in Artificial Intelligence Research:
+               Large-Scale Evidence and an Early-Warning Signature for Emerging Topics},
+  journal   = {Quantitative Science Studies},
+  year      = {2026},
+  publisher = {MIT Press},
+  doi       = {10.1162/QSS.a.532}
+}
+```
+
+and, if you use the data, the Zenodo archive:
 
 ```bibtex
 @misc{khanbayov2026topics_data,
